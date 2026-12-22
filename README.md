@@ -62,3 +62,4 @@ Write the project config file on day one and commit it. Everything else in the p
 Claude Code is a product of Anthropic. Claude Code Skills is a separate skill pack and is not affiliated with or endorsed by Anthropic. Behavior may differ across Claude Code versions.
 
 <!-- m:b10aa03b64 -->
+
